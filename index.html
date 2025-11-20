@@ -72,15 +72,14 @@
     <div class="container">
         <h2>Formulario</h2>
         <form>
-            <!-- ERROR 1: minlength requiere 10 caracteres pero maxlength solo permite 3 -->
             <label>Nombre:</label>
-            <input type="text" minlength="10" maxlength="3" required>
+            <input type="text" required>
 
             <label>Email:</label>
             <input type="email" required>
 
-            <!-- ERROR 2: botón type="button" no envía el formulario -->
-            <button type="button">Enviar</button>
+            <!-- CORREGIDO: type="submit" para que el botón envíe el formulario -->
+            <button type="submit">Enviar</button>
         </form>
     </div>
 </body>
